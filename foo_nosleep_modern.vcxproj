@@ -126,7 +126,7 @@
       <TreatAngleIncludeAsExternal>true</TreatAngleIncludeAsExternal>
       <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
       <DisableAnalyzeExternal>true</DisableAnalyzeExternal>
-      <AdditionalOptions>/d2notypeopt</AdditionalOptions>
+      <AdditionalOptions>/d2notypeopt /Gw</AdditionalOptions>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
       <StringPooling>true</StringPooling>
       <FloatingPointModel>Fast</FloatingPointModel>
@@ -140,6 +140,7 @@
       <EnableUAC>false</EnableUAC>
       <AdditionalDependencies>../sdk/foobar2000/shared/shared-$(Platform).lib;%(AdditionalDependencies)</AdditionalDependencies>
       <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
     </Link>
     <PostBuildEvent>
       <Message>Creating component archive...</Message>
@@ -178,7 +179,7 @@
       <PreprocessorDefinitions>NDEBUG;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <Optimization>MaxSpeed</Optimization>
-      <AdditionalOptions>/d2notypeopt</AdditionalOptions>
+      <AdditionalOptions>/d2notypeopt /Gw</AdditionalOptions>
       <AdditionalIncludeDirectories>$(SolutionDir)..\3rdParty\WTL10_10320\Include;$(SolutionDir)..\sdk\foobar2000\sdk;$(SolutionDir)..\sdk\foobar2000\shared;$(SolutionDir)..\sdk\foobar2000;$(SolutionDir)..\sdk;$(ProjectDir);$(ProjectDir)PMD;$(ProjectDir)PMD\ymfm;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <DisableAnalyzeExternal>true</DisableAnalyzeExternal>
@@ -197,6 +198,7 @@
       <EnableUAC>false</EnableUAC>
       <AdditionalDependencies>../sdk/foobar2000/shared/shared-$(Platform).lib;%(AdditionalDependencies)</AdditionalDependencies>
       <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
     </Link>
     <PostBuildEvent>
       <Message>Creating component archive...</Message>
